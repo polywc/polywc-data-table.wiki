@@ -15,7 +15,16 @@ You can include the polywc-data-table web-component directly by using bower. Wit
 
 ### Include JavaScript file
 
-In order to use the library:
+In order to use the library, you need to have polymer installed and linked in the HTML page head section:
+
+    <!-- POLYMER --> 
+    <link rel="import" href="bower_components/polymer/polymer.html">
+    <script type="text/javascript" src="bower_components/webcomponentsjs/webcomponents-lite.min.js"></script>
+
+Then, add the reference to the data-table:
+
+    <!-- POLYWc-DATA-TABLE -->
+    <link rel="import" href="bower_components/polywc-data-table/polywc-data-table.html">
 
     
 
