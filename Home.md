@@ -51,8 +51,6 @@ The polywc-data-table is the table with its captions (attribute "caption"). The 
 
 Notice that 
 
-### Example
-
 ## License
 
 The library has released with the LGPL license. For further details see the [README](https://github.com/donpir/polywc-data-table) file.
