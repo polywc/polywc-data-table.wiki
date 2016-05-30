@@ -16,7 +16,7 @@ You can include the polywc-data-table web-component directly by using bower. Wit
 
     bower install polywc-data-table
 
-### Include JavaScript file
+#### Include JavaScript file
 
 In order to use the library, you need to have polymer installed and linked in the HTML page head section:
 
@@ -32,7 +32,7 @@ Then, add the reference to the data-table:
 
 The data-table can load data from various sources (i.e., array, restful services). The second import (polywc-data-source-array) links the source array able to use data from a javascript array.
 
-### Create data-table
+#### Create data-table
 
 In order to use the library you need to type the following:
 
