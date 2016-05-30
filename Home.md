@@ -2,10 +2,13 @@
 
 Polywc-data-table 
 
-## Demo
+## Demo example
 
+A running example of the data-table is available [here](http://donpir.github.io/polywc-data-table/).
 
 ## Getting Started
+
+A brief tutorial on how to install and use the polywc-data-table.
 
 #### Bower Installation
 
