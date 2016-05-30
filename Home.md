@@ -23,10 +23,30 @@ In order to use the library, you need to have polymer installed and linked in th
 
 Then, add the reference to the data-table:
 
-    <!-- POLYWc-DATA-TABLE -->
+    <!-- POLYWC-DATA-TABLE -->
     <link rel="import" href="bower_components/polywc-data-table/polywc-data-table.html">
+    <link rel="import" href="bower_components/polywc-data-table/polywc-data-source-array.html">
 
-    
+The data-table can load data from various sources (i.e., array, restful services). The second import (polywc-data-source-array) links the source array able to use data from a javascript array.
+
+### Create data-table
+
+In order to use the library you need to type the following:
+
+     <polywc-data-table id="tblBooks" caption="List of books" 
+             headers='["id", "Author", "Title", "Year"]'
+             fields='["id", "author", "title", "year"]'
+             show-pager>
+         <polywc-data-source-array id="dsArray"></polywc-data-source-array>
+     </polywc-data-table>
+
+The polywc-data-table is the table with its captions (attribute "caption"). The attributes are:
+
+   * headers: an array of strings that indicates the label to display in the table header;
+   * show-pager: when specified, it shows the pager at the bottom of the table;
+   * fields: an array of string that specifies the 
+
+Notice that 
 
 ### Example
 
