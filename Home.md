@@ -1,6 +1,6 @@
 #  polywc-data-table
 
-Polywc-data-table 
+The _polywc-data-table_ is an HTML Table with pagination.
 
 ## Demo example
 
