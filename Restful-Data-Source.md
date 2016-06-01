@@ -1,1 +1,1 @@
-# Restful Data Source
+This Section explains how to use the data table with pagination, retrieving JSON data from a restful service.
